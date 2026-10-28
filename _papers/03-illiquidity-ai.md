@@ -13,7 +13,7 @@ journal: "Review of Financial Studies"
 journal_status: "R&R"
 presentations:
   - "NBER Big Data, Artificial Intelligence, and Financial Economics Conference"
-  - "FIFI"
+  - "Fixed Income and Financial Institutions Conference"
   - "SFS Cavalcade AP"
 meta: []
 teaser: |

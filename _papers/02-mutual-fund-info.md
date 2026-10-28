@@ -8,7 +8,7 @@ authors:
   - name: Clemens Sialm
     url: "https://faculty.mccombs.utexas.edu/clemens.sialm/"
 journal: "Journal of Financial Economics"
-journal_status: "R&R"
+journal_status: "CA"
 links:
   - label: "NBER WP #34520"
     url: "https://www.nber.org/papers/w34520"
@@ -20,5 +20,5 @@ presentations:
   - "CEPR ESSFM Gerzensee"
 meta: []
 teaser: |
-  Mutual funds create liquidity for investors by issuing demandable equity shares while holding illiquid securities. We study the informational implications of this liquidity creation by examining frequent trading suspensions in China, which temporarily eliminate market liquidity in affected stocks. These suspensions cause significant mispricing of mutual funds due to inaccurate valuations of their illiquid holdings. We find that investors actively acquire information about suspended stocks held by mutual funds, driving flows into underpriced funds. This information is subsequently incorporated into stock prices when trading resumes. Our findings suggest that this nonbank liquidity creation stimulates information acquisition about illiquid, information-sensitive assets.
+  Mutual funds create liquidity by issuing demandable equity claims against illiquid holdings. We study the informational effects of this liquidity creation by exploiting frequent trading suspensions in China. When a portfolio stock is suspended, its market liquidity vanishes, and the fund's reported valuation becomes stale, leaving the fund mispriced. We find that investors acquire information about suspended stocks held in fund portfolios and reallocate capital toward underpriced funds. This information is subsequently incorporated into stock prices once trading resumes. Our findings suggest that, unlike liquidity created through bank debt, equity-based liquidity from nonbank intermediaries stimulates information acquisition about illiquid assets.
 ---

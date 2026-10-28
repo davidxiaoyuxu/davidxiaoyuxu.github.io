@@ -17,6 +17,8 @@
       <p class="paper-venue">
         {% if include.paper.journal_status == "R&R" -%}
           Revise and Resubmit at the <span class="journal">{{ include.paper.journal }}</span>
+        {%- elsif include.paper.journal_status == "CA" -%}
+          Conditionally Accepted at the <span class="journal">{{ include.paper.journal }}</span>
         {%- else -%}
           <span class="journal">{{ include.paper.journal }}</span>{% if include.paper.journal_status %}, {{ include.paper.journal_status }}{% endif %}
         {%- endif %}
