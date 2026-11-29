@@ -8,7 +8,7 @@ links:
     url: "https://www.nber.org/papers/w35273"
   - label: "NBER Digest"
     url: "https://www.nber.org/digest/202609/artificial-intelligence-and-hedge-fund-investing"
-image: "picture/ai_adv_disclosure.png"
+image: "picture/ai_fund_alpha_labor.png"
 authors:
   - name: Shuang Chen
     url: "https://sites.google.com/view/shuang"
