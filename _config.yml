@@ -20,6 +20,7 @@ exclude:
   - Gemfile.lock
   - MD/
   - README.md
+  - CLAUDE.md
   - vendor/
   - figure_scripts/
   - CV.pdf~
