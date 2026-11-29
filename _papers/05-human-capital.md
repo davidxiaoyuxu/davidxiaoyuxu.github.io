@@ -3,7 +3,7 @@ order: 3
 section: working
 title: "Human Capital and Local Credit Supply: Evidence from the Mortgage Industry"
 paper_url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5467930"
-image: "picture/dfw_branches.png"
+image: "picture/us_county_lo.png"
 authors:
   - name: Ruidi Huang
     url: "https://sites.google.com/site/huangruidi/"
