@@ -11,6 +11,8 @@ authors:
     url: "https://www.erikjmayer.com/"
   - name: Sheridan Titman
     url: "https://scholar.google.com/citations?user=vh-p0doAAAAJ&hl=en"
+journal: "Journal of Financial Economics"
+journal_status: "R&R"
 awards:
   - "Best Paper Finalist — Northern Finance Association Meeting (2025)"
   - "Best Paper Semifinalist — Financial Management Association Meeting (2025)"
