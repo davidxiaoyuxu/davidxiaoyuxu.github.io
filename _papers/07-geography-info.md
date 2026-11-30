@@ -1,6 +1,7 @@
 ---
-order: 7
+order: 2
 section: publication
+topic: funds
 title: "The Geography of Information Acquisition"
 paper_url: "https://www.cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis/article/geography-of-information-acquisition/5171124198C467068FD56FF3C6E605A8"
 links:

@@ -1,6 +1,7 @@
 ---
-order: 2
+order: 0
 section: working
+topic: funds
 title: "The Growth and Performance of Artificial Intelligence in Asset Management"
 paper_url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5638612"
 links:

@@ -1,6 +1,7 @@
 ---
-order: 4
+order: 3
 section: working
+topic: credit
 title: "What Do Lead Banks Learn from Leveraged Loan Investors?"
 paper_url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4668027"
 links:

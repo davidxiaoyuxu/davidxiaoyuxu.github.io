@@ -197,17 +197,60 @@ p { margin: 0 0 1em; }
   margin: -0.5rem 0 2rem;
 }
 
-.research-section { margin-bottom: 3rem; }
-
-.research-section h2 {
+/* Row of jump links to the topic groups, under the research statement. */
+.topic-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: -1rem 0 2.5rem;
   font-size: 1rem;
+}
+
+.topic-nav a {
+  padding: 0 1.15rem;
+  border-bottom: 0;
+  border-left: 1px solid var(--rule);
+}
+
+.topic-nav a:first-child { border-left: 0; }
+
+/* The words grow on hover. The span is scaled, not the link, so the dividers and the neighbours stay put. */
+.topic-nav a span {
+  display: inline-block;
+  transition: transform var(--transition);
+}
+
+.topic-nav a:hover span,
+.topic-nav a:focus-visible span { transform: scale(1.12); }
+
+@media (prefers-reduced-motion: reduce) {
+  .topic-nav a span { transition: none; }
+}
+
+.research-section {
+  margin-bottom: 3rem;
+  scroll-margin-top: 1rem;
+}
+
+/* Topic headings: title case in the body ink, a thin rule, and a short accent bar at its left end. */
+.research-section h2 {
+  position: relative;
+  font-size: 1.45rem;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.18em;
-  color: var(--muted);
+  color: var(--ink);
   border-bottom: 1px solid var(--rule);
-  padding-bottom: 0.5rem;
-  margin-bottom: 1.75rem;
+  padding-bottom: 0.55rem;
+  margin-bottom: 2rem;
+}
+
+.research-section h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 3.5rem;
+  height: 3px;
+  background: var(--accent);
 }
 
 .paper {
@@ -572,6 +615,12 @@ p { margin: 0 0 1em; }
     gap: 1.25rem;
   }
   .home-photo { max-width: 240px; margin: 0 auto; }
+  .topic-nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+  }
+  .topic-nav a { border-left: 0; }
   .paper-image {
     max-width: 80%;
     margin: 0 auto;

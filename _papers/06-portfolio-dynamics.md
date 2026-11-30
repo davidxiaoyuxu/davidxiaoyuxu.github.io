@@ -1,6 +1,7 @@
 ---
-order: 6
+order: 5
 section: publication
+topic: credit
 title: "Portfolio Dynamics and the Supply of Safe Securities"
 paper_url: "https://pubsonline.informs.org/doi/10.1287/mnsc.2024.07100"
 links:

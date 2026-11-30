@@ -2,21 +2,27 @@
 layout: default
 title: Research
 ---
-{% assign working = site.papers | where: "section", "working" | sort: "order" %}
-{% assign published = site.papers | where: "section", "publication" | sort: "order" %}
+{% comment %}
+  Papers are grouped by topic (frontmatter field `topic`), newest first within a
+  topic (field `order`, 0 = first). Published and working papers share a group;
+  the bold journal line on each card shows the status.
+  To add or rename a group, edit the list below: key|Heading, comma separated.
+{% endcomment %}
+{% assign topics = "credit|Credit Intermediation,bonds|Liquidity in Secondary Markets,funds|Asset Management" | split: "," %}
 
 <p class="research-statement">I study liquidity and information in modern credit markets and asset management, with a focus on nonbank financial institutions.</p>
 
-<section class="research-section">
-  <h2>Working Papers</h2>
-  {% for paper in working %}
-    {% include paper-card.html paper=paper %}
-  {% endfor %}
-</section>
+<nav class="topic-nav" aria-label="Research topics">
+  {% for t in topics %}{% assign parts = t | split: "|" %}<a href="#{{ parts[0] }}"><span>{{ parts[1] }}</span></a>{% endfor %}
+</nav>
 
-<section class="research-section">
-  <h2>Publications</h2>
-  {% for paper in published %}
+{% for t in topics %}
+  {% assign parts = t | split: "|" %}
+  {% assign papers = site.papers | where: "topic", parts[0] | sort: "order" %}
+<section class="research-section" id="{{ parts[0] }}">
+  <h2>{{ parts[1] }}</h2>
+  {% for paper in papers %}
     {% include paper-card.html paper=paper %}
   {% endfor %}
 </section>
+{% endfor %}

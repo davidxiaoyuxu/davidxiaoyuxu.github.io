@@ -1,6 +1,7 @@
 ---
-order: 6
+order: 1
 section: working
+topic: funds
 title: "Information Acquisition by Mutual Fund Investors: Evidence from Stock Trading Suspensions"
 paper_url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5047094"
 image: "picture/misprc_nav_exitret_obs.png"

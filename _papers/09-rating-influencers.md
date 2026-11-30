@@ -1,6 +1,7 @@
 ---
-order: 1
+order: 2
 section: working
+topic: credit
 title: "From Rating Consumers to Rating Influencers: The Investor's Role in Corporate Loan Ratings"
 paper_url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7266039"
 image: "picture/rating_dist_dr.png"

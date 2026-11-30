@@ -1,6 +1,7 @@
 ---
-order: 5
+order: 1
 section: working
+topic: bonds
 title: "Illiquidity Meets Intelligence: AI-Driven Price Discovery in Corporate Bonds"
 paper_url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5297667"
 image: "picture/ai_price_discovery.png"

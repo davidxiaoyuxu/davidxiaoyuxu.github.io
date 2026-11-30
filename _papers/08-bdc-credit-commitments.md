@@ -1,6 +1,7 @@
 ---
-order: 0
+order: 1
 section: working
+topic: credit
 title: "Credit Commitments by Nonbanks"
 paper_url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6843664"
 image: "picture/bdc_agg_qtr.png"
